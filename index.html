@@ -4,17 +4,13 @@
   <meta charset="UTF-8">
   <meta name="google" content="notranslate">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Level Up: 2027! 🚀🐾</title>
+  <title>Proud of You & Happy 2027 ✨🐾</title>
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body {
       min-height: 100vh;
-      background-color: #141619;
-      background-image: 
-        linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
-      background-size: 32px 32px;
-      color: #f0f4f8;
+      background: linear-gradient(180deg, #1b2432 0%, #273447 60%, #1f2a38 100%);
+      color: #f4f6f9;
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
       text-align: center;
       overflow-x: hidden;
@@ -24,223 +20,149 @@
       position: relative;
       z-index: 10;
       padding: 40px 18px 100px;
-      max-width: 620px;
+      max-width: 600px;
       margin: 0 auto;
     }
     .badge {
       display: inline-block;
-      background: rgba(232, 125, 13, 0.15);
-      border: 1px solid #e87d0d;
-      color: #ff9f43;
-      padding: 6px 14px;
+      background: rgba(246, 185, 59, 0.15);
+      border: 1px solid rgba(246, 185, 59, 0.5);
+      color: #f8c291;
+      padding: 6px 16px;
       border-radius: 20px;
-      font-size: 0.85rem;
-      font-weight: bold;
-      letter-spacing: 1px;
-      margin-bottom: 14px;
-      text-transform: uppercase;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 16px;
     }
     h1 {
-      font-size: 2.1rem;
-      background: linear-gradient(90deg, #ff9f43, #00d2d3);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
+      font-size: 2rem;
+      color: #f6b93b;
       margin-bottom: 18px;
+      font-weight: 700;
     }
     .card {
-      background: rgba(28, 31, 38, 0.9);
-      border: 1px solid rgba(0, 210, 211, 0.3);
-      border-radius: 16px;
-      padding: 25px 20px;
-      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.6);
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 18px;
+      padding: 26px 22px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
     }
     .greeting {
-      font-size: 1.1rem;
-      line-height: 1.7;
-      color: #d2dae2;
+      font-size: 1.12rem;
+      line-height: 1.8;
+      color: #e6ecf2;
       margin-bottom: 22px;
     }
     .highlight {
-      color: #ff9f43;
-      font-weight: bold;
+      color: #f8c291;
+      font-weight: 600;
     }
-    /* 2x2-es cicás rács */
+    /* 2x2-es cicás galéria */
     .cat-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       gap: 12px;
-      margin: 15px 0 20px;
+      margin: 15px 0 22px;
     }
     .cat-grid img {
       width: 100%;
       aspect-ratio: 1 / 1;
       object-fit: cover;
-      border-radius: 12px;
-      border: 2px solid rgba(255, 159, 67, 0.5);
-      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
-      transition: transform 0.25s ease;
-    }
-    .cat-grid img:hover {
-      transform: scale(1.03);
-      border-color: #00d2d3;
+      border-radius: 14px;
+      border: 2px solid rgba(248, 194, 145, 0.4);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
     }
     .footer-note {
-      font-size: 1.05rem;
-      color: #00d2d3;
-      font-weight: 600;
+      font-size: 1.08rem;
+      color: #fad390;
+      line-height: 1.6;
       margin-top: 8px;
     }
-    .falling-item {
+    .gentle-float {
       position: fixed;
-      top: -40px;
+      top: -30px;
       pointer-events: none;
       user-select: none;
       z-index: 5;
+      opacity: 0.75;
     }
-    #renderBtn {
+    #wishBtn {
       position: fixed;
       bottom: 22px;
       right: 22px;
       z-index: 100;
-      background: linear-gradient(45deg, #e87d0d, #ff9f43);
-      color: #141619;
+      background: linear-gradient(45deg, #f6b93b, #f8c291);
+      color: #1b2432;
       border: none;
       padding: 12px 20px;
-      border-radius: 10px;
-      font-size: 1rem;
-      font-weight: 800;
+      border-radius: 25px;
+      font-size: 0.98rem;
+      font-weight: 700;
       cursor: pointer;
-      box-shadow: 0 5px 20px rgba(232, 125, 13, 0.4);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.35);
     }
-    #renderBtn:active { transform: scale(0.95); }
-    #fxCanvas {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      pointer-events: none;
-      z-index: 50;
-    }
+    #wishBtn:active { transform: scale(0.97); }
   </style>
 </head>
 <body>
 
   <div class="container">
-    <div class="badge">Achievement Unlocked: Semester 1 Passed 🏆</div>
-    <h1>Congrats & Happy 2027! 🚀</h1>
+    <div class="badge">First Semester Complete 🌟</div>
+    <h1>So Proud of You! Happy 2027 🐾</h1>
 
     <div class="card">
       <p class="greeting">
-        Massive congratulations on crushing your first-semester high school exams! 
-        Wishing you an epic <span class="highlight">2027</span> packed with zero render crashes, 
-        next-level creations in <span class="highlight">Blender & Unreal</span>, and plenty of purring inspiration.
-      </p>
+        Passing your first-semester high school exams is a huge achievement, and we are so proud of your strength and hard work.<br><br>
+        May <span class="highlight">2027</span> bring you peaceful days, plenty of quiet joy creating in <span class="highlight">Blender</span>
 
-      <!-- 4 cica kép (töltsd fel őket cat1.jpg - cat4.jpg néven, vagy írd át a fájlneveket) -->
+      <!-- 4 cica kép (cat1.jpg - cat4.jpg) -->
       <div class="cat-grid">
-        <img src="kep11.jpeg" alt="Cat 1">
-        <img src="kep12.jpeg" alt="Cat 2">
-        <img src="kep13.jpeg" alt="Cat 3">
-        <img src="kep14.jpeg" alt="Cat 4">
+        <img src="cat1.jpg" alt="Cat 1">
+        <img src="cat2.jpg" alt="Cat 2">
+        <img src="cat3.jpg" alt="Cat 3">
+        <img src="cat4.jpg" alt="Cat 4">
       </div>
 
       <p class="footer-note">
-        Keep creating awesome worlds! 🐾✨
+        Take things one step at a time—you are doing great.<br>
+        With all our love! 💛
       </p>
     </div>
   </div>
 
-  <button id="renderBtn">Render 2027 Fireworks! 🎆</button>
-  <canvas id="fxCanvas"></canvas>
+  <button id="wishBtn">Send Quiet Warm Wishes ✨</button>
 
   <script>
-    // 1. Hulló cicás és 3D-s ikonok
-    const icons = ["🐾", "🐱", "🧊", "✨", "🚀", "🎮"];
-    function spawnIcon() {
+    // Lágyan, lassan hulló ikonok (hang nélkül)
+    const icons = ["🐾", "🐱", "✨", "💛"];
+    function createGentleIcon(burst = false) {
       const el = document.createElement("div");
-      el.className = "falling-item";
+      el.className = "gentle-float";
       el.textContent = icons[Math.floor(Math.random() * icons.length)];
       el.style.left = Math.random() * 100 + "vw";
-      el.style.fontSize = (16 + Math.random() * 16) + "px";
+      el.style.fontSize = (15 + Math.random() * 12) + "px";
       document.body.appendChild(el);
 
-      const duration = 5000 + Math.random() * 4000;
+      const duration = burst ? (4500 + Math.random() * 2500) : (7000 + Math.random() * 4000);
       const start = Date.now();
       function animate() {
         const p = (Date.now() - start) / duration;
-        el.style.top = (-40 + p * (window.innerHeight + 80)) + "px";
-        el.style.transform = `translateX(${Math.sin(p * 4) * 20}px)`;
+        el.style.top = (-30 + p * (window.innerHeight + 60)) + "px";
+        el.style.transform = `translateX(${Math.sin(p * 3) * 15}px)`;
         if (p < 1) requestAnimationFrame(animate);
         else el.remove();
       }
       animate();
     }
-    setInterval(spawnIcon, 400);
 
-    // 2. "Level Up" hang és Blender/Unreal színű tűzijáték
-    const canvas = document.getElementById("fxCanvas");
-    const ctx = canvas.getContext("2d");
-    function resize() {
-      canvas.width = window.innerWidth;
-      canvas.height = window.innerHeight;
-    }
-    window.addEventListener("resize", resize);
-    resize();
+    setInterval(() => createGentleIcon(false), 900);
 
-    let sparks = [];
-    const colors = ["#ff9f43", "#e87d0d", "#00d2d3", "#54a0ff", "#ffffff"];
-
-    function playLevelUpSound() {
-      const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-      const notes = [523.25, 659.25, 783.99, 1046.50]; // C5, E5, G5, C6
-      notes.forEach((freq, idx) => {
-        const osc = audioCtx.createOscillator();
-        const gain = audioCtx.createGain();
-        osc.type = "triangle";
-        osc.frequency.setValueAtTime(freq, audioCtx.currentTime + idx * 0.09);
-        gain.gain.setValueAtTime(0.25, audioCtx.currentTime + idx * 0.09);
-        gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + idx * 0.09 + 0.4);
-        osc.connect(gain);
-        gain.connect(audioCtx.destination);
-        osc.start(audioCtx.currentTime + idx * 0.09);
-        osc.stop(audioCtx.currentTime + idx * 0.09 + 0.4);
-      });
-    }
-
-    document.getElementById("renderBtn").addEventListener("click", () => {
-      playLevelUpSound();
-      for (let i = 0; i < 90; i++) {
-        const angle = Math.random() * Math.PI * 2;
-        const speed = Math.random() * 6 + 1.5;
-        sparks.push({
-          x: canvas.width / 2,
-          y: canvas.height / 2,
-          vx: Math.cos(angle) * speed,
-          vy: Math.sin(angle) * speed,
-          color: colors[Math.floor(Math.random() * colors.length)],
-          life: 75
-        });
+    document.getElementById("wishBtn").addEventListener("click", () => {
+      for (let i = 0; i < 18; i++) {
+        setTimeout(() => createGentleIcon(true), i * 120);
       }
     });
-
-    function animateSparks() {
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-      for (let i = sparks.length - 1; i >= 0; i--) {
-        const s = sparks[i];
-        s.x += s.vx;
-        s.y += s.vy;
-        s.vy += 0.05;
-        s.life--;
-        ctx.globalAlpha = s.life / 75;
-        ctx.fillStyle = s.color;
-        ctx.fillRect(s.x, s.y, 4, 4);
-        if (s.life <= 0) sparks.splice(i, 1);
-      }
-      ctx.globalAlpha = 1;
-      requestAnimationFrame(animateSparks);
-    }
-    animateSparks();
   </script>
 </body>
 </html>
+
